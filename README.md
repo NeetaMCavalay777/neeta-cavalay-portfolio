@@ -1,4 +1,4 @@
-# Neeta Cavalay — Portfolio
+# Neeta Cavalay Portfolio
 
 Personal portfolio for Neeta M Cavalay, BTech CSE (AI/ML) undergrad at RV University, Bengaluru.
 
